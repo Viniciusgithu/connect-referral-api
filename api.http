@@ -1,0 +1,16 @@
+
+GET http://localhost:3333
+Content-Type: application/json
+
+###
+
+POST http://localhost:3333/subscriptions
+Content-Type: application/json
+
+{
+    "name": "John",
+    "email": "john@example.com"
+}
+
+###
+GET http://localhost:3333/invites/f5636ee6-dbb7-4d8f-a7e0-e8aab17f6064
